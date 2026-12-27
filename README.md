@@ -67,3 +67,7 @@ Add knowledge: Django admin (`/admin`) -> Documents -> add -> select -> action
 
 Point `LLM_BASE_URL` / `LLM_MODEL` / `LLM_API_KEY` at any OpenAI-compatible
 provider (DeepSeek, Groq, Together, OpenRouter, OpenAI). No code change.
+
+## License
+
+MIT — see `LICENSE`.

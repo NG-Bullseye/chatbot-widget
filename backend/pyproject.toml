@@ -2,6 +2,7 @@
 name = "chatbot-widget-backend"
 version = "0.1.0"
 description = "Customer-agnostic website chatbot: Django + LangGraph + Langfuse"
+license = "MIT"
 requires-python = ">=3.11"
 dependencies = [
     "django>=5.0,<5.2",
